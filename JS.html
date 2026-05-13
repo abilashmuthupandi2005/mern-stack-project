@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Display the name</h2>
+        <input type="text" id="name">
+        <button onclick="show()">Show</button>
+        <p id="res"></p>
+<script>
+    function show(){
+        let name=document.getElementById("name").value;
+        document.getElementById("res").innerHTML="Hello"+name;
+    }
+</script>
+</body>
+</html>

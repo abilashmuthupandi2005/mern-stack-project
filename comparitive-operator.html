@@ -1,0 +1,20 @@
+<!DOCTYPE html> 
+<html> 
+<body> 
+<h3>Comparison Operators</h3> 
+<input type="number" id="n1" placeholder="Number 1"><br><br> 
+<input type="number" id="n2" placeholder="Number 2"><br><br> 
+<button onclick="compare()">Compare</button> 
+<p id="cmp"></p> 
+<script> 
+function compare() { 
+let a = Number(n1.value); 
+let b = Number(n2.value); 
+cmp.innerHTML = 
+"a == b : " + (a == b) + "<br>" + 
+"a === b : " + (a === b) + "<br>" + 
+"a > b : " + (a > b); 
+} 
+</script> 
+</body> 
+</html>

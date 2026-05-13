@@ -1,0 +1,14 @@
+<!DOCTYPE html> 
+<html> 
+    <body> 
+        <h3>Symbol Example</h3> 
+        <button onclick="show()">Show</button> 
+        <p id="res"></p> 
+        <script> 
+        let id = Symbol("id"); 
+        function show() { 
+            document.getElementById("res").innerHTML = id.toString(); 
+        } 
+        </script> 
+    </body> 
+</html> 

@@ -1,0 +1,15 @@
+<!DOCTYPE html> 
+<html> 
+    <body> 
+        <h3>Voting Eligibility</h3> 
+        <input type="number" id="age"> 
+        <button onclick="check()">Check</button> 
+        <p id="res"></p> 
+        <script> 
+        function check() { 
+            let age = document.getElementById("age").value; 
+            document.getElementById("res").innerHTML = age >= 18; 
+        } 
+        </script> 
+    </body> 
+</html>

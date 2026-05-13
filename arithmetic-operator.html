@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Arithmetic</h2>
+        <input type="number" id="a" placeholder="Enter A"><br><br>
+        <input type="number" id="b" placeholder="Enter B"><br><br>
+        <button onclick="show()">Show Answes</button>
+        <p id="res"></p>
+        <script>
+            function show(){
+                let a=Number(document.getElementById("a").value);
+                let b=Number(document.getElementById("b").value);
+                document.getElementById("res").innerHTML=
+                "Addition " + (a+b) + "<br>" +
+                "Subtraction " + (a-b) + "<br>" +
+                "Multiplication " + (a*b) + "<br>" +
+                "Division " + (a/b) + "<br>" +
+                "modulus " + (a%b) ;
+            }
+        </script>
+    </body>
+</html>

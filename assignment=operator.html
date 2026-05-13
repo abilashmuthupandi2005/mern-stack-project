@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Assignment</h2>
+        <input type="number" id="x" placeholder="Enter value"><br><br>
+        <button onclick="reveal()">Reveal</button>
+        <p id="res"></p>
+        <script>
+            function reveal(){
+                let x = Number(document.getElementById("x").value);
+                x+=5;
+                x-=7;
+                x*=9;
+                document.getElementById("res").innerHTML="Final value "+x;
+            }
+        </script>
+    </body>
+</html>

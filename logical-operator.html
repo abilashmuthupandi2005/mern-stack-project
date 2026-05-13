@@ -1,0 +1,18 @@
+<!DOCTYPE html> 
+<html> 
+<body> 
+<h3>Logical Operators</h3> 
+<input type="number" id="age" placeholder="Enter Age"><br><br> 
+<button onclick="check()">Check</button> 
+<p id="logic"></p> 
+<script> 
+function check() { 
+let age = Number(document.getElementById("age").value); 
+if (age >= 18 && age <= 60) 
+logic.innerHTML = "Eligible"; 
+else 
+logic.innerHTML = "Not Eligible"; 
+} 
+</script> 
+</body> 
+</html> 

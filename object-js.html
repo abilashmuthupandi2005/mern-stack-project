@@ -1,0 +1,21 @@
+<!DOCTYPE html> 
+<html> 
+<body> 
+<h3>Student Details</h3> 
+<button onclick="show()">Show Student</button> 
+<p id="out"></p> 
+<script> 
+function show() { 
+let student = { 
+name: "Madhubala", 
+age: 20, 
+course: "JavaScript" 
+}; 
+document.getElementById("out").innerHTML = 
+student.name + "<br>" + 
+student.age + "<br>" + 
+student.course; 
+} 
+</script> 
+</body> 
+</html>

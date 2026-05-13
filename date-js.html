@@ -1,0 +1,14 @@
+<!DOCTYPE html> 
+<html> 
+<body> 
+<h3>Current Time</h3> 
+<button onclick="time()">Show Time</button> 
+<p id="res"></p> 
+<script> 
+function time() { 
+let t = new Date(); 
+document.getElementById("res").innerHTML = t.toLocaleTimeString(); 
+} 
+</script> 
+</body> 
+</html>

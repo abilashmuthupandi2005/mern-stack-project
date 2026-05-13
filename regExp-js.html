@@ -1,0 +1,16 @@
+<!DOCTYPE html> 
+<html> 
+<body> 
+<h3>Check Number</h3> 
+<input type="text" id="text"> 
+<button onclick="check()">Check</button> 
+<p id="out"></p> 
+<script> 
+function check() { 
+let pattern = /\d/; 
+let value = document.getElementById("text").value; 
+document.getElementById("out").innerHTML = pattern.test(value); 
+} 
+</script> 
+</body> 
+</html>
